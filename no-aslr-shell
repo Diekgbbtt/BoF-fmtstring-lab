@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+setarch $(uname -m) -R /usr/bin/bash
